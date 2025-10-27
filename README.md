@@ -1,6 +1,6 @@
-# Projeto: Manipulação de Bits e Exibição Visual em Tela (C++)
+# Manipulação de Bits e Exibição Visual em Tela
 
-## Descrição:
+## Descrição
 
 Este projeto foi desenvolvido como parte do curso **Programação de Computadores** e tem como objetivo exercitar o uso de **operações bit a bit (bitwise)**, manipulação de **inteiros de 8, 16 e 32 bits**, uso de **caracteres gráficos da tabela ASCII**, **códigos de cores ANSI** e **geração de números pseudoaleatórios**.
 
